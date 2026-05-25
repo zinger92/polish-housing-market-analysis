@@ -1,5 +1,8 @@
 # Polish Housing Market Analysis
 
+## Dashboard Preview
+
+![Dashboard Preview](dashboard_housing_market.png)
 
 ## Project Overview
 
@@ -77,4 +80,3 @@ The analysis addresses the following key questions:
 - `README.md` — project documentation
 - `requirements.txt` — project dependencies
 - `tableau_housing_market.twb` - Tableau dashboard
-- `dashboard_housing_market.png` - dashboard preview
